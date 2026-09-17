@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbit — AI task dashboard</title>
+<meta name="description" content="Turn a vague goal into milestones, tasks, subtasks and time estimates you can actually work through.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">
+      <span class="mark">O</span>
+      <span><b>Orbit</b><span>plan · track · finish</span></span>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="rail-foot" id="mode"></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="search">
+        <span class="mag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></span>
+        <input id="q" type="search" placeholder="Search projects and tasks" aria-label="Search projects and tasks">
+        <kbd>/</kbd>
+      </div>
+      <button class="btn" id="palette" title="Command palette">⌘K</button>
+      <button class="btn primary" id="new-top">+ <span class="lbl">New project</span></button>
+    </header>
+    <div id="view"></div>
+  </main>
+</div>
+
+<div class="toasts" id="toasts"></div>
+<script src="app.js"></script>
+</body>
+</html>
