@@ -1,4 +1,4 @@
-# Orbit – Task Management Dashboard
+# Orbit(beta) – Task Management Dashboard
 
 Orbit is a productivity and task management platform designed to help users organize their work, track goals, and manage projects through an interactive dashboard. It provides a centralized workspace for planning tasks, monitoring progress, and maintaining productivity.
 
